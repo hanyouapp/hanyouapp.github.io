@@ -1,12 +1,393 @@
-<!DOCTYPE HTML>                                                                
-<html lang="en">                                                                
-    <head>                                                                      
-        <meta charset="utf-8">   
-        <link rel="canonical" href="https://www.hanyou.app" />                    
-    </head>                                                                                                                                                                  
-    <body>                                                                      
-        <h1>                                                                    
-            The page been moved to <a href="https://www.hanyou.app">https://www.hanyou.app</a>
-        </h1>                                                                  
-    </body>                                                                    
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HanYou — Chinese dictionary, pinyin reader and translator</title>
+    <meta name="description" content="Start with a character, a photo, or a line of text. HanYou brings traditional and simplified Chinese together with readings in Mandarin and Cantonese, even offline.">
+    <link rel="canonical" href="https://www.hanyou-app.com/">
+    <meta name="theme-color" content="#faf5e9">
+    <meta property="og:title" content="HanYou — Chinese dictionary, pinyin reader and translator">
+    <meta property="og:description" content="Start with a character, a photo, or a line of text. HanYou brings traditional and simplified Chinese together with readings in Mandarin and Cantonese, even offline.">
+    <link rel="icon" type="image/webp" href="assets/hanyou.webp">
+    <link rel="stylesheet" href="styles.css?v=7">
+    <script defer src="site.js?v=3"></script>
+    <script defer src="contact.js?v=1"></script>
+  </head>
+  <body class="hanyou">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap header-row">
+        <a class="brand" href="/" aria-label="HanYou home"><img src="assets/hanyou.webp" width="160" height="160" alt=""><span>HanYou</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#reading">News</a>
+          <a href="#study">Study</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a class="sibling" href="https://www.yomiwa.net/">Yomiwa <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="headline">
+        <div class="hero-copy">
+          <p class="kicker"><span lang="zh">中文</span><i aria-hidden="true"></i> Chinese dictionary</p>
+          <h1 id="headline">Read Chinese<br>word by <em>word.</em></h1>
+          <p class="intro">Start with a character, a photo, or a line of text. HanYou brings traditional and simplified Chinese together with readings in Mandarin and Cantonese, even offline.</p>
+          <div class="badges">
+            <a href="https://apps.apple.com/us/app/hanyou-chinese-dictionary/id901093520" aria-label="Download HanYou on the App Store"><img src="assets/app-store.png" width="440" height="150" alt="Download on the App Store"></a>
+            <a href="https://play.google.com/store/apps/details?id=com.yomiwa.hanyou" aria-label="Get HanYou on Google Play"><img src="assets/google-play.png" width="460" height="135" alt="Get it on Google Play"></a>
+          </div>
+          <p class="purchase">Free to download · In-app purchases</p>
+          <a class="companion-invite" href="#study"><img src="assets/companion-1.webp" width="384" height="384" alt="">Meet your study companion</a>
+        </div>
+        <div class="showcase" aria-label="HanYou iPhone screenshots">
+          <div class="stage">
+            <div class="halo" aria-hidden="true"></div>
+            <div class="slide" id="screen-0" data-caption="Type huoche to find 火车 (train). The results show readings with tone marks so you can distinguish it from 货车 (freight vehicle).">
+              <div class="device">
+                <img src="assets/cn-search.webp" width="820" height="1783" alt="HanYou showing Chinese search results for huoche" fetchpriority="high">
+              </div>
+              <div class="gloss">
+                <span class="gloss-mark" aria-hidden="true"></span>
+                <b lang="zh">火车</b>
+                <span class="pron">huǒchē</span>
+                <strong>train</strong>
+              </div>
+            </div>
+            <div class="slide" id="screen-1" data-caption="This passage is written in traditional Chinese. Read the pinyin above 火車 (train), tap the word for its meaning, or listen to the sentence." hidden>
+              <div class="device">
+                <img src="assets/cn-reader.webp" width="820" height="1775" alt="Traditional Chinese passage with pinyin above the words">
+              </div>
+              <div class="gloss">
+                <span class="gloss-mark" aria-hidden="true"></span>
+                <b lang="zh">火車</b>
+                <span class="pron">huǒchē</span>
+                <strong>train · traditional form</strong>
+              </div>
+            </div>
+            <div class="slide" id="screen-2" data-caption="The entry for 火车 pairs the Mandarin reading huǒchē with audio, definitions and the measure words used when counting trains." hidden>
+              <div class="device">
+                <img src="assets/cn-entry.webp" width="820" height="1783" alt="HanYou Chinese dictionary entry and pronunciation for 火车">
+              </div>
+              <div class="gloss">
+                <span class="gloss-mark" aria-hidden="true"></span>
+                <b lang="zh">火车</b>
+                <span class="pron">huǒchē</span>
+                <strong>train · simplified form</strong>
+              </div>
+            </div>
+          </div>
+          <div class="switches" aria-label="Choose an app screen" hidden>
+            <button type="button" aria-controls="screen-0" aria-pressed="true">Pinyin search</button>
+            <button type="button" aria-controls="screen-1" aria-pressed="false">Text analyzer</button>
+            <button type="button" aria-controls="screen-2" aria-pressed="false">Word detail</button>
+          </div>
+          <p class="hero-caption" aria-live="polite">Type huoche to find 火车 (train). The results show readings with tone marks so you can distinguish it from 货车 (freight vehicle).</p>
+        </div>
+      </section>
+      <section class="chapter news-chapter" id="reading" aria-labelledby="reading-title">
+        <div class="wrap chapter-spread">
+          <div class="chapter-copy">
+            <p class="kicker">Today’s Words · Chinese news</p>
+            <h2 id="reading-title">Learn vocabulary from the news</h2>
+            <p class="chapter-intro">Today’s Words brings together vocabulary from Chinese-language news and the stories it came from. Check the words and their readings in one place, then open the original story to see how they fit into a sentence.</p>
+            <div class="field-notes">
+              <div><h3>Read the vocabulary before the story</h3><p>Scan the characters, Mandarin readings and definitions grouped by article. Tap a word to open its dictionary entry, listen to it and compare the simplified and traditional spellings.</p></div>
+              <div><h3>Follow the original Chinese with pinyin</h3><p>Open the source article in HanYou’s browser and turn on pinyin. Tap an unfamiliar word in a sentence to see what it means without leaving the page.</p></div>
+              <div><h3>Practice the words you want to keep</h3><p>Save a word from its dictionary entry to a personal list, or tap the flashcard button in Today’s Words to study the day’s vocabulary together. Pro unlocks the full daily selection.</p></div>
+            </div>
+          </div>
+          <figure class="news-sample">
+            <a class="news-enlarge" href="assets/cn-news-iphone.webp" aria-label="Enlarge HanYou’s news vocabulary screenshot" aria-describedby="news-caption" data-title="Today’s Words in HanYou">
+              <img src="assets/cn-news-iphone.webp" width="1206" height="2622" alt="Full HanYou iPhone screen showing 旅客列车 and 事故 with Mandarin readings, China Daily headlines and their English translations." loading="lazy">
+              <span class="zoom" aria-hidden="true">⤢</span>
+            </a>
+            <figcaption id="news-caption">HanYou pairs <span lang="zh-Hans">旅客列车</span> (passenger train) with a China Daily headline about a route linking China, Mongolia and Russia. Below it, <span lang="zh-Hans">事故</span> (accident) is highlighted in a second story.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="features" id="features">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="kicker">A look inside</p>
+              <h2>Explore HanYou</h2>
+            </div>
+            <span class="gallery-label">iPhone screenshots</span>
+          </div>
+          <div class="gallery">
+            <article class="feature">
+              <a href="assets/cn-entry.webp" class="screen-link tint-0" data-title="Find Chinese words by pronunciation" aria-describedby="feature-1-detail" aria-label="Enlarge screenshot: HanYou entry for 火车 with its reading and definitions"><span class="mini-phone"><img src="assets/cn-entry.webp" width="820" height="1783" alt="HanYou entry for 火车 with its reading and definitions" loading="lazy"></span><span class="zoom" aria-hidden="true">⤢</span></a>
+              <div class="feature-copy">
+                <p class="category">Dictionary</p>
+                <h3>Find Chinese words by pronunciation</h3>
+                <div class="feature-detail" id="feature-1-detail">
+                  <p>Type <i>huoche</i> without tone marks to find <span lang="zh">火车</span> (<i>huǒchē</i>, train) alongside <span lang="zh">货车</span> (<i>huòchē</i>, freight vehicle). The tone marks and definitions help you pick the word you heard.</p>
+                  <p>Search in simplified or traditional characters, use pinyin for Mandarin or Jyutping for Cantonese, or draw an unfamiliar character. Open an entry to hear the pronunciation and see how the word is used.</p>
+                </div>
+              </div>
+            </article>
+            <article class="feature">
+              <a href="assets/cn-camera.webp" class="screen-link tint-1" data-title="Read Chinese in books, comics and signs" aria-describedby="feature-2-detail" aria-label="Enlarge screenshot: HanYou recognizing the name of Admiralty on a Hong Kong sign"><span class="mini-phone"><img src="assets/cn-camera.webp" width="820" height="1776" alt="HanYou recognizing the name of Admiralty on a Hong Kong sign" loading="lazy"></span><span class="zoom" aria-hidden="true">⤢</span></a>
+              <div class="feature-copy">
+                <p class="category">Camera</p>
+                <h3>Read Chinese in books, comics and signs</h3>
+                <div class="feature-detail" id="feature-2-detail">
+                  <p>Point the camera at a menu, a comic panel or a street sign, or open a saved photo or screenshot. HanYou recognizes simplified and traditional characters offline, in horizontal lines and vertical columns.</p>
+                  <p>In this Hong Kong street sign, HanYou identifies <span lang="zh-Hant">金鐘</span> and shows its Mandarin reading and the place name “Admiralty.” Tap another word for its dictionary entry, or send the text to the analyzer. Live camera scanning is a Pro feature on iOS.</p>
+                </div>
+              </div>
+            </article>
+            <article class="feature">
+              <a href="assets/cn-reader.webp" class="screen-link tint-2" data-title="Follow a passage with pinyin" aria-describedby="feature-3-detail" aria-label="Enlarge screenshot: Three sentences about a train journey with pinyin above the characters"><span class="mini-phone"><img src="assets/cn-reader.webp" width="820" height="1775" alt="Three sentences about a train journey with pinyin above the characters" loading="lazy"></span><span class="zoom" aria-hidden="true">⤢</span></a>
+              <div class="feature-copy">
+                <p class="category">Text analyzer</p>
+                <h3>Follow a passage with pinyin</h3>
+                <div class="feature-detail" id="feature-3-detail">
+                  <p>Paste a paragraph or import text from a photo. HanYou finds the word boundaries and places pinyin above the characters. In <span lang="zh-Hant">我坐火車去台北</span> (“I take the train to Taipei”), you can read <span lang="zh-Hant">火車</span> as one word, <i>huǒchē</i>.</p>
+                  <p>Tap a word to see its meaning in context, listen to the passage, or explore a grammar pattern the analyzer recognizes. You can keep reading from the same place.</p>
+                </div>
+              </div>
+            </article>
+            <article class="feature">
+              <a href="assets/cn-study.webp" class="screen-link tint-3" data-title="Practice vocabulary with flashcards" aria-describedby="feature-4-detail" aria-label="Enlarge screenshot: HanYou flashcard session for 意识"><span class="mini-phone"><img src="assets/cn-study.webp" width="820" height="1776" alt="HanYou flashcard session for 意识" loading="lazy"></span><span class="zoom" aria-hidden="true">⤢</span></a>
+              <div class="feature-copy">
+                <p class="category">Flashcards</p>
+                <h3>Practice vocabulary with flashcards</h3>
+                <div class="feature-detail" id="feature-4-detail">
+                  <p>The card shows <span lang="zh-Hans">意识</span> (<i>yìshi</i>). Try recalling its meaning, “consciousness” or “awareness,” before revealing the answer. Mark how well you remembered it so HanYou can schedule another review.</p>
+                  <p>Start with words you saved while reading, your lookup history, or a built-in HSK list. Spaced repetition brings difficult words back sooner and leaves more time between reviews for familiar ones.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="questions">
+            <details>
+              <summary>Can I use Zhuyin or Cantonese readings?</summary>
+              <p>On iOS, choose pinyin or Zhuyin for Mandarin, or use Jyutping for Cantonese. Tone colors and audio help you check the pronunciation.</p>
+            </details>
+            <details>
+              <summary>How do I read a Chinese webpage?</summary>
+              <p>On iOS, share a Safari page to HanYou to add pinyin. Tap a word on the page to see its dictionary entry.</p>
+            </details>
+            <details>
+              <summary>How do I use a measure word correctly?</summary>
+              <p>Open a noun’s entry to see its classifiers where available. For focused practice, look in the built-in grammar and measure-word lists. You can also open grammar patterns to see their HSK level and add your own notes.</p>
+            </details>
+            <details>
+              <summary>Can I keep my study progress across devices?</summary>
+              <p>On iOS, iCloud sync keeps your vocabulary lists, notes and study progress together across devices. Add the companion widget to your Home Screen to see its current form between sessions.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="chapter reference-chapter" id="dictionary-guide" aria-labelledby="dictionary-guide-title">
+        <div class="wrap chapter-spread">
+          <div class="chapter-copy">
+            <p class="kicker">Chinese word lookup on iOS</p>
+            <h2 id="dictionary-guide-title">See why the spoken tone changes</h2>
+            <p class="chapter-intro">Both characters in <span lang="zh">你好</span> have a third tone in the dictionary. Say them together and the first tone rises. HanYou shows the spoken reading and explains the change, including patterns with <span lang="zh">一</span> and <span lang="zh">不</span>.</p>
+            <div class="field-notes">
+              <div><h3>Choose a pronunciation system</h3><p>Read Mandarin in pinyin or Zhuyin, with optional tone colors. For Cantonese, search by Jyutping and play the Cantonese pronunciation.</p></div>
+              <div><h3>Explore the character family</h3><p>Tap a character for its radical, structure and stroke count, then follow related characters that share a component. Stroke-order diagrams also work through the characters in a word.</p></div>
+              <div><h3>See how a word fits the sentence</h3><p>Where available, entries pair each meaning with examples and list the measure words that go with a noun. The Text Analyzer also picks out grammar patterns in a passage.</p></div>
+            </div>
+          </div>
+          <figure class="entry-sheet">
+            <figcaption>Mandarin tone changes</figcaption>
+            <div class="sample-line" lang="zh"><ruby>你<rt>nǐ</rt></ruby><ruby>好<rt>hǎo</rt></ruby></div>
+            <p class="translation">“Hello.”</p>
+            <dl class="word-facts">
+              <div><dt>Dictionary reading</dt><dd><b lang="zh-Latn">nǐ hǎo</b><span>Two third tones</span></dd></div>
+              <div><dt>Spoken together</dt><dd><b lang="zh-Latn">ní hǎo</b><span>The first syllable takes a rising tone.</span></dd></div>
+              <div><dt>Zhuyin reading</dt><dd><b lang="zh-Bopo">ㄋㄧˇ ㄏㄠˇ</b><span>Dictionary tones in Bopomofo</span></dd></div>
+            </dl>
+          </figure>
+        </div>
+      </section>
+      <section class="chapter study-chapter" id="study" aria-labelledby="study-title">
+        <div class="wrap chapter-spread">
+          <div class="chapter-copy">
+            <p class="kicker">Flashcards and progress on iOS</p>
+            <h2 id="study-title">Meet your study companion</h2>
+            <p class="chapter-intro">Your companion starts as a little drop of ink. As you earn XP it takes on eight forms, from Sprout at level 1 to Shifu at level 57. In Progress, you can dress it for a festival, give it a floating charm, or change its aura.</p>
+            <div class="field-notes">
+              <div><h3>Build a daily review habit</h3><p>Build your Daily Quest from saved words or an HSK list. Spaced repetition brings words back when they’re due. Finish the Daily Quest to unlock a Side Quest.</p></div>
+              <div><h3>Practice a word in a sentence</h3><p>In the Pro sentence-building quiz, put shuffled tiles in order to reconstruct an example sentence. Check the tones, scripts and classifiers on the answer card.</p></div>
+              <div><h3>Find the cards that need work</h3><p>Open Card Mastery to see a word’s review history and next due date. Sort a list by weakest first, or revisit cards in Practice without moving their scheduled review.</p></div>
+            </div>
+          </div>
+          <div class="companion-view">
+            <figure class="rank-figure">
+              <div class="ink-wash"><img id="rank-art" src="assets/companion-1.webp" alt="Sprout study companion" width="384" height="384" loading="lazy"></div>
+              <figcaption id="rank-caption" aria-live="polite"><strong>Sprout</strong><span>Level 1</span></figcaption>
+            </figure>
+            <fieldset class="rank-picker" hidden>
+              <legend>Explore the eight ranks</legend>
+              <div class="rank-options">
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="1" data-rank="Sprout" data-level="1" aria-label="Sprout, level 1" checked>
+                    <span><img src="assets/companion-1.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="2" data-rank="Beginner" data-level="4" aria-label="Beginner, level 4">
+                    <span><img src="assets/companion-2.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="3" data-rank="Apprentice" data-level="10" aria-label="Apprentice, level 10">
+                    <span><img src="assets/companion-3.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="4" data-rank="Student" data-level="18" aria-label="Student, level 18">
+                    <span><img src="assets/companion-4.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="5" data-rank="Scholar" data-level="27" aria-label="Scholar, level 27">
+                    <span><img src="assets/companion-5.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="6" data-rank="Adept" data-level="37" aria-label="Adept, level 37">
+                    <span><img src="assets/companion-6.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="7" data-rank="Expert" data-level="47" aria-label="Expert, level 47">
+                    <span><img src="assets/companion-7.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+                <label class="rank-option">
+                    <input type="radio" name="study-rank" value="8" data-rank="Shifu" data-level="57" aria-label="Shifu, level 57">
+                    <span><img src="assets/companion-8.webp" alt="" width="384" height="384" loading="lazy"></span>
+                  </label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </section>
+      <section class="chapter reading-chapter" id="study-lists" aria-labelledby="study-lists-title">
+        <div class="wrap chapter-spread">
+          <div class="chapter-copy">
+            <p class="kicker">Vocabulary lists on iOS</p>
+            <h2 id="study-lists-title">Study the Chinese you’ll use next</h2>
+            <p class="chapter-intro">Before a trip, open the travel list and learn to recognize a boarding pass in both scripts. For an exam, choose from HSK 3.0 words and characters, or TOCFL vocabulary for study in Taiwan.</p>
+            <div class="field-notes">
+              <div><h3>Learn by topic</h3><p>Work through four-character idioms (chengyu), measure words, or a practical list for restaurants, transport or the office. You can also choose your own vocabulary lists for the Daily Quest.</p></div>
+              <div><h3>Read traditional and simplified text offline</h3><p>HanYou recognizes more than 13,000 characters in photographs, in horizontal lines or vertical columns. Download the separate translation model for offline sentence translation into English.</p></div>
+              <div><h3>Take a sentence off the page</h3><p>Share an article from Safari for readings and tappable definitions. In the Text Analyzer, listen to a pasted passage and open a grammar point to see its structure and examples.</p></div>
+            </div>
+          </div>
+          <figure class="deck-sample">
+            <figcaption>From the travel vocabulary list</figcaption>
+            <p class="deck-name">Airports, High-Speed Rail &amp; Metro</p>
+            <dl class="travel-words">
+              <div><dt lang="zh">机场 <small>機場</small></dt><dd><span>jīchǎng</span>airport</dd></div>
+              <div><dt lang="zh">机票 <small>機票</small></dt><dd><span>jīpiào</span>plane ticket</dd></div>
+              <div><dt lang="zh">登机牌 <small>登機牌</small></dt><dd><span>dēngjīpái</span>boarding pass</dd></div>
+            </dl>
+          </figure>
+        </div>
+      </section>
+      <section id="reviews" class="reviews wrap">
+        <div class="review-intro">
+          <p class="kicker">Reader reviews</p>
+          <h2>In their words.</h2>
+          <p class="score"><b>4.6</b> <span aria-hidden="true">★</span> <span class="outof">/ 5</span></p>
+          <a class="rating-source" href="https://apps.apple.com/us/app/hanyou-chinese-dictionary/id901093520?see-all=reviews">175 US App Store ratings ↗</a>
+          <small>As of November 26, 2026</small>
+        </div>
+        <div class="quotes three-reviews">
+          <figure class="quote">
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote cite="https://play.google.com/store/apps/details?id=com.yomiwa.hanyou&amp;reviewId=2f5010ac-c8f7-4438-8040-34f9dcbfabf4">“Good app.”</blockquote>
+            <figcaption>
+              <b>Nasser Elsayed</b>
+              <a href="https://play.google.com/store/apps/details?id=com.yomiwa.hanyou&amp;reviewId=2f5010ac-c8f7-4438-8040-34f9dcbfabf4">Google Play · <time datetime="2026-06-01">Jun 1, 2026</time> <span aria-hidden="true">↗</span></a>
+              <details class="review-original"><summary>Translated from German</summary><p lang="de">gut app.</p></details>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <span class="review-stars" aria-label="4 out of 5 stars">★★★★☆</span>
+            <blockquote cite="https://apps.apple.com/hk/app/hanyou-chinese-dictionary/id901093520?see-all=reviews#review-13379789192-title">“Very helpful. I recommend it for use at university.”</blockquote>
+            <figcaption>
+              <b>Laoann</b>
+              <a href="https://apps.apple.com/hk/app/hanyou-chinese-dictionary/id901093520?see-all=reviews#review-13379789192-title">Hong Kong App Store · <time datetime="2025-11-10">Nov 10, 2025</time> <span aria-hidden="true">↗</span></a>
+              <details class="review-original"><summary>Translated from Chinese</summary><p lang="zh-Hans">很帮助。推荐大学使用。</p></details>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <span class="review-stars" aria-label="4 out of 5 stars">★★★★☆</span>
+            <blockquote cite="https://play.google.com/store/apps/details?id=com.yomiwa.hanyou&amp;reviewId=d092e976-feb4-4836-ac90-fc61abe86836">“The pronunciation isn't that good :/ BUT I LOVE that you can put a story/text and click on the words to get it translated :D”</blockquote>
+            <figcaption>
+              <b>TheDreamship</b>
+              <a href="https://play.google.com/store/apps/details?id=com.yomiwa.hanyou&amp;reviewId=d092e976-feb4-4836-ac90-fc61abe86836">Google Play · <time datetime="2025-02-15">Feb 15, 2025</time> <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-layout">
+          <div class="contact-intro">
+            <p class="kicker">HanYou support</p>
+            <h2 id="contact-title">How can we help?</h2>
+            <p>Ask a question, report a problem, or tell us what you’d like to see in HanYou. We’ll reply to the email address you enter here.</p>
+          </div>
+          <form class="contact-form" aria-label="Contact HanYou support" data-app="HanYou" method="post">
+            <div class="contact-fields">
+              <label>Name <span>(optional)</span><input name="name" autocomplete="name" maxlength="100"></label>
+              <label>Email <span>(required)</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+            </div>
+            <label>Message <span>(required)</span><textarea name="message" rows="5" maxlength="5000" required aria-describedby="contact-help"></textarea></label>
+            <p id="contact-help">For help with the app, include your device and app version.</p>
+            <div class="contact-trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off" maxlength="200"></label></div>
+            <div id="contact-captcha" aria-label="Spam protection"></div>
+            <p class="contact-notice">Google reCAPTCHA helps prevent spam. <a href="https://policies.google.com/privacy">Privacy</a> · <a href="https://policies.google.com/terms">Terms</a></p>
+            <button class="contact-send" type="submit" disabled>Send message</button>
+            <p id="contact-status" role="status" aria-live="polite"></p>
+            <noscript>Please enable JavaScript to use the form, or <a href="mailto:contact@nomadai.org">email our support team</a>.</noscript>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="foot-top">
+          <div class="footer-brand">
+            <img src="assets/hanyou.webp" width="160" height="160" alt="">
+            <div>
+              <strong>HanYou</strong>
+              <span>Your Chinese dictionary</span>
+            </div>
+          </div>
+          <div class="badges">
+            <a href="https://apps.apple.com/us/app/hanyou-chinese-dictionary/id901093520" aria-label="Download HanYou on the App Store"><img src="assets/app-store.png" width="440" height="150" alt="Download on the App Store"></a>
+            <a href="https://play.google.com/store/apps/details?id=com.yomiwa.hanyou" aria-label="Get HanYou on Google Play"><img src="assets/google-play.png" width="460" height="135" alt="Get it on Google Play"></a>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <div class="support">
+            <a href="#contact">Contact us</a>
+            <a href="mailto:feedback.ios@yomiwa.net">iOS support</a>
+            <a href="mailto:android.devteam@yomiwa.net">Android support</a>
+            <a href="https://www.yomiwa.net/privacy/ios/">iOS privacy</a>
+            <a href="https://www.yomiwa.net/privacy/android/">Android privacy</a>
+          </div>
+          <a href="https://www.yomiwa.net/">Yomiwa for Japanese <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title">
+      <div class="dialog-top">
+        <h2 id="dialog-title">Screenshot</h2>
+        <button type="button" class="close" aria-label="Close screenshot">×</button>
+      </div>
+      <div class="dialog-image"><img class="full-shot" alt=""></div>
+      <p class="dialog-caption"></p>
+      <a class="original-image" target="_blank" rel="noopener">Open full-resolution image <span aria-hidden="true">↗</span></a>
+      <div class="dialog-foot">
+        <button type="button" data-step="-1" aria-label="Previous screenshot">←</button>
+        <span class="counter" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next screenshot">→</button>
+      </div>
+    </dialog>
+  </body>
 </html>
